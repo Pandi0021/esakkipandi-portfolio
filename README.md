@@ -4,7 +4,7 @@
 ---
 
 ## 🚀 About Me
-Backend Software Engineer with 2+ years of experience designing and delivering enterprise-grade applications across Warehouse Management, ERP, Asset Tracking, and Procurement Planning domains. Passionate about building scalable, maintainable, and production-stable systems.
+Backend Software Engineer with 2.5+ years of experience designing and delivering enterprise-grade applications across Warehouse Management, ERP, Asset Tracking, and Procurement Planning domains. Passionate about building scalable, maintainable, and production-stable systems.
 
 📧 esakkipandi0011@gmail.com  
 🔗 [LinkedIn](https://linkedin.com/in/esakkipandisoftwareengineer)  
